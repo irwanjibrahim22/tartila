@@ -2,9 +2,12 @@
 
 Baca Al-Quran, tahlil dan doa dengan suku kata rumi, warna tajwid, audio setiap ayat, terjemahan dan tafsir Melayu.
 
-- **Laman:** folder `docs/` (GitHub Pages)
-- **Android:** `docs/Tartila.apk`
-- **iPhone:** buka laman dalam Safari, Kongsi, Tambah ke Skrin Utama
+## [▶ Buka Tartila](https://irwanjibrahim22.github.io/tartila/)
+
+## [⬇ Muat turun APK untuk Android](https://irwanjibrahim22.github.io/tartila/docs/Tartila.apk)
+
+- **Android:** muat turun APK, buka fail itu, kemudian tekan Pasang. Android 8 ke atas.
+- **iPhone:** buka laman dalam Safari, tekan Kongsi, pilih Tambah ke Skrin Utama.
 
 ## Sumber kandungan
 - Teks Arab dan tafsir: Kementerian Agama RI melalui equran.id. Tafsir disesuaikan ke bahasa Melayu secara automatik.
