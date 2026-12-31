@@ -1,0 +1,6 @@
+kunci.*
+*.jks
+*.keystore
+keluar/
+node_modules/
+__pycache__/

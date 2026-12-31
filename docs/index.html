@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ms" data-web="ya">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tartila</title>
+<meta name="claude:search" content="Aplikasi baca Al-Quran, tahlil dan doa dengan suku kata rumi mengikut tajwid, gaya mushaf Duo Arab-Latin. Pembaca memilih daripada 114 surah, Yasin, ayat lazim, tahlil, doa arwah, doa kenduri dan doa harian, mendengar audio setiap ayat, membaca terjemahan Melayu dan tafsir. Rupa seperti Quran fizikal: kulit merah, bingkai corak biru emas dan penanda ayat berhias.">
+<link rel="stylesheet" href="fon.css">
+<link rel="stylesheet" href="gaya.css">
+<meta name="description" content="Baca Al-Quran, tahlil dan doa dengan suku kata rumi, warna tajwid, audio, terjemahan dan tafsir Melayu.">
+<meta name="theme-color" content="#8d1723">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tartila">
+<link rel="apple-touch-icon" href="ikon-180.png">
+<link rel="icon" href="ikon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<main id="app"><p style="color:#fff3cd;padding:30vh 20px;text-align:center;font-size:20px">Membuka mushaf…</p></main>
+<section id="main" aria-label="Pemain audio" hidden></section>
+<dialog id="panel" aria-labelledby="ptajuk"><header><h2 id="ptajuk"></h2><button id="ptutup">Tutup</button></header><div id="pisi"></div></dialog>
+<script src="ornamen.js"></script>
+<script src="tajwid.js"></script>
+<script src="bacaan.js"></script>
+<script src="app.js"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body>
+</html>
